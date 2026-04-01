@@ -1123,9 +1123,12 @@ section:nth-child(even) {
   display: block;
 }
 
-/* Make Express icon visible on dark bg */
+/* Make Express / Next.js icons visible on dark bg */
 .skill-icon-item .express-icon {
   filter: invert(1) brightness(0.85);
+}
+.skill-icon-item .devicon-nextjs-plain {
+  color: #fff;
 }
 
 .skill-icon-item span {
@@ -1923,17 +1926,20 @@ body.light-mode strong {
    SKILL PROFICIENCY BADGES
    ========================================= */
 .skill-cat-header {
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  overflow: hidden;
 }
 
 .proficiency-badge {
   margin-left: auto;
-  padding: 0.2rem 0.65rem;
+  flex-shrink: 0;
+  padding: 0.18rem 0.5rem;
   border-radius: 50px;
-  font-size: 0.65rem;
+  font-size: 0.58rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
 }
 
 .proficiency-badge.expert {
@@ -2173,7 +2179,7 @@ body.light-mode strong {
 .scroll-progress {
   position: fixed;
   top: 0; left: 0;
-  height: 3px;
+  height: 4px;
   width: 0%;
   background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent));
   z-index: 10001;
@@ -2201,7 +2207,6 @@ body.light-mode strong {
 /* =========================================
    SECTION WATERMARKS
    ========================================= */
-section { overflow: hidden; }
 .section-watermark {
   position: absolute;
   top: -0.15em;
@@ -2216,6 +2221,8 @@ section { overflow: hidden; }
   user-select: none;
   z-index: 0;
   letter-spacing: -0.05em;
+  overflow: hidden;
+  max-width: 100%;
 }
 
 /* =========================================

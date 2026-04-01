@@ -255,7 +255,6 @@ AOS.init({
       scrub: 1,
     },
     y: 120,
-    opacity: 0.3,
     ease: 'none',
   });
 })();
@@ -302,36 +301,24 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 (function initScrollAnimations() {
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
 
-  // Stagger Timeline Cards
+  // Stagger Timeline Cards — use gsap.to so elements are visible by default
   ScrollTrigger.batch('.timeline-card', {
-    onEnter: batch => gsap.fromTo(batch,
-      { opacity: 0, y: 60, scale: 0.95 },
-      { opacity: 1, y: 0, scale: 1, duration: 0.8, stagger: 0.15, ease: 'power3.out', overwrite: true }
-    ),
-    start: 'top 85%',
+    onEnter: batch => gsap.to(batch, {
+      opacity: 1, y: 0, scale: 1,
+      duration: 0.8, stagger: 0.15, ease: 'power3.out', overwrite: true
+    }),
+    onLeaveBack: batch => gsap.to(batch, { opacity: 1, overwrite: true }),
+    start: 'top 90%',
   });
 
   // Stagger Project Cards
-  ScrollTrigger.batch('.project-card', {
-    onEnter: batch => gsap.fromTo(batch,
-      { opacity: 0, y: 60, scale: 0.95, rotationX: 10 },
-      { opacity: 1, y: 0, scale: 1, rotationX: 0, duration: 0.8, stagger: 0.15, ease: 'power3.out', overwrite: true }
-    ),
-    start: 'top 85%',
-  });
-
-  // Section Headers Reveal
-  gsap.utils.toArray('.section-header').forEach(header => {
-    gsap.from(header, {
-      scrollTrigger: {
-        trigger: header,
-        start: 'top 90%',
-      },
-      y: 40,
-      opacity: 0,
-      duration: 1,
-      ease: 'back.out(1.4)'
-    });
+  ScrollTrigger.batch('.project-card:not(.hidden)', {
+    onEnter: batch => gsap.to(batch, {
+      opacity: 1, y: 0, scale: 1,
+      duration: 0.8, stagger: 0.15, ease: 'power3.out', overwrite: true
+    }),
+    onLeaveBack: batch => gsap.to(batch, { opacity: 1, overwrite: true }),
+    start: 'top 90%',
   });
 
 })();
