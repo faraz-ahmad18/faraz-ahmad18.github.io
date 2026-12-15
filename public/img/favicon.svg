@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- FA monogram: letters are drawn as strokes (no font dependency) -->
+  <rect width="64" height="64" rx="14" fill="#141416"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
+  <!-- F -->
+  <path d="M12 14H30V21H19V28H27.5V35H19V47H12Z" fill="#f5f3ef"/>
+  <!-- A -->
+  <path d="M34 47L42.5 17.5L51 47M37 38.5H48" fill="none" stroke="#f08146" stroke-width="7" stroke-linejoin="round"/>
+</svg>
