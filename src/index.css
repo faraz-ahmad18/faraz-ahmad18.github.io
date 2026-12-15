@@ -95,6 +95,8 @@
     @apply border-border outline-ring/50;
   }
   html {
+    /* keep the scrollbar's space when the modal locks scrolling, so the page doesn't jump sideways */
+    scrollbar-gutter: stable;
     scroll-behavior: smooth;
     scroll-padding-top: 6rem;
   }
