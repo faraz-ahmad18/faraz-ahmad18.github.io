@@ -69,7 +69,7 @@ export const about = {
   paragraphs: [
     "I'm a **Senior Software Engineer** at Samsung with 5+ years of experience building production **LLM applications, ML infrastructure, and distributed backend systems**. I work across the stack, from RAG pipelines and model training to Next.js front ends and Spring Boot services on Kubernetes.",
     "At Samsung I built an **LLM-powered analytics assistant** using LangChain and RAG over a campaign data platform ingesting 50M+ events a day, cutting analyst report time by 65%. I also built an end-to-end **MLOps pipeline on GCP Vertex AI** that took model retraining from five days to 18 hours, a **Featurebase DB** caching layer with 40% faster queries, and migrated **Apache Airflow** from AWS to GCP for a 25% cost reduction.",
-    "Beyond work, I'm a competitive programmer with a **4-star CodeChef rating** (max 1936) and Institute Rank 1, and I hold a **Deep Learning** certification from IIT Kharagpur.",
+    "Beyond work, I'm a competitive programmer with a **4-star CodeChef rating** (max 1936) and Institute Rank 1, and I hold a **Deep Learning** certification from NPTEL, IIT Madras.",
   ],
   highlights: [
     "LLM apps & RAG",
@@ -315,7 +315,7 @@ export type Achievement = {
 export const achievements: Achievement[] = [
   { title: "4-Star CodeChef Coder", text: "Maximum rating of **1936** with Institute Rank 1 at Galgotias University.", icon: "star", href: "https://www.codechef.com/users/faraz6879", linkLabel: "View profile", featured: true },
   { title: "CodeChef LunchTime", text: "Secured **243rd rank** among 5,364 candidates with Institute Rank 1.", icon: "trophy" },
-  { title: "Deep Learning Specialization", text: "Certified by **IIT Kharagpur** in neural networks, CNNs, RNNs, and optimization techniques.", icon: "cert", href: "https://drive.google.com/file/d/1LzszIqy4fqHfnACohwSh4Q8P3-BM5njU/view?usp=sharing", linkLabel: "View certificate", featured: true },
+  { title: "Deep Learning Certification", text: "Certified through **NPTEL, IIT Madras** in neural networks, CNNs, RNNs, and optimization techniques.", icon: "cert", href: "https://drive.google.com/file/d/1LzszIqy4fqHfnACohwSh4Q8P3-BM5njU/view?usp=sharing", linkLabel: "View certificate", featured: true },
   { title: "Technical Recognition at Samsung", text: "Recognized for exceptional **performance optimization** and cost reduction in current role.", icon: "award" },
   { title: "Cisco CCNAv7: Intro to Networks", text: "Certified in networking fundamentals, protocols, and OSI model architecture.", icon: "network", href: "https://drive.google.com/file/d/1i8r0c3IxHJWQRRYHNXPGIBM_cFnBDTc0/view?usp=sharing", linkLabel: "View certificate" },
   { title: "Coding Ninjas Certification", text: "Certified in Data Structures & Algorithms by **Coding Ninjas**.", icon: "laptop", href: "https://drive.google.com/file/d/1cYuJFHhBeZsmonLQ_fCXkMwtpgK4-tyD/view?usp=sharing", linkLabel: "View certificate" },
@@ -332,7 +332,7 @@ export const education = {
   highlights: [
     "Institute Rank 1 in Competitive Programming",
     "4-Star CodeChef (max rating 1936)",
-    "Deep Learning Specialization, IIT Kharagpur",
+    "Deep Learning Certification, NPTEL, IIT Madras",
     "Cisco Intro to Networks Certification",
   ],
 };
