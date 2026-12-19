@@ -29,7 +29,7 @@ export const profile = {
   education: "B.Tech Software Eng · CGPA 8.8",
   email: "fa6879@gmail.com",
   resumeUrl:
-    "https://drive.google.com/file/d/10zo7Ajk4suWnFWMje0XTleULmzU81qtS/view?usp=sharing",
+    "https://drive.google.com/file/d/1e7dkncTDkLUcPvjxOaCmSDJ6TBSN3qkH/view?usp=sharing",
   /** About card portrait: transparent cutout shown over a backdrop */
   portrait: "/img/webp/portrait-cutout.webp",
   /** animated version, not in use (kept to switch back to later) */
