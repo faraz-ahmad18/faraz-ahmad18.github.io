@@ -57,7 +57,7 @@ export type Social = { label: string; href: string; icon: IconType };
 
 export const socials: Social[] = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/faraz-ahmad18/", icon: FaLinkedinIn },
-  { label: "GitHub", href: "https://github.com/FarazAhmadNagrami", icon: SiGithub },
+  { label: "GitHub", href: "https://github.com/faraz-ahmad18", icon: SiGithub },
   { label: "LeetCode", href: "https://leetcode.com/fa6879/", icon: SiLeetcode },
   { label: "CodeChef", href: "https://www.codechef.com/users/faraz6879", icon: SiCodechef },
   { label: "Email", href: "mailto:fa6879@gmail.com", icon: lu(Mail) },
@@ -250,7 +250,7 @@ export const projects: Project[] = [
       "Privacy filter and encrypted backups (Argon2id + XChaCha20-Poly1305), with tests across the TypeScript core and Rust host and ADRs documenting the design.",
     ],
     tech: ["Tauri", "Rust", "React", "TypeScript", "SQLite", "MCP", "Ollama"],
-    github: "https://github.com/FarazAhmadNagrami/carryover",
+    github: "https://github.com/faraz-ahmad18/carryover",
     demo: "https://carryoverapp.github.io/carryover/",
     demoLabel: "Website & demo",
   },
@@ -268,7 +268,7 @@ export const projects: Project[] = [
       "Google SSO authentication with NextAuth.",
     ],
     tech: ["Next.js", "TypeScript", "Groq LLM API", "D3.js", "Python", "GCP", "NextAuth"],
-    github: "https://github.com/FarazAhmadNagrami/codelens",
+    github: "https://github.com/faraz-ahmad18/codelens",
     demo: "https://codelens-tohr.vercel.app/",
   },
   {
@@ -283,7 +283,7 @@ export const projects: Project[] = [
       "Powered by Gemini AI, built on Next.js and TypeScript with NextAuth.",
     ],
     tech: ["Next.js", "TypeScript", "Gemini AI", "NextAuth"],
-    github: "https://github.com/FarazAhmadNagrami/medscan-ai",
+    github: "https://github.com/faraz-ahmad18/medscan-ai",
     demo: "https://medscansai.vercel.app/",
   },
   {
@@ -299,7 +299,7 @@ export const projects: Project[] = [
       "OpenCV pipeline for real-time gesture capture, with a Tkinter interface and Hunspell-powered word suggestions.",
     ],
     tech: ["Python", "TensorFlow", "Keras", "OpenCV", "Tkinter"],
-    github: "https://github.com/FarazAhmadNagrami/Sign-language-Detector",
+    github: "https://github.com/faraz-ahmad18/Sign-language-Detector",
   },
 ];
 

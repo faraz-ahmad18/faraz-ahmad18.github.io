@@ -2,7 +2,7 @@
 
 Personal portfolio of Faraz Ahmad, Senior Software Engineer building LLM applications, ML infrastructure and distributed backend systems.
 
-**Live site:** https://farazahmadportfolio.netlify.app/
+**Live site:** https://faraz-ahmad18.github.io/
 
 ## Stack
 
@@ -10,7 +10,7 @@ Personal portfolio of Faraz Ahmad, Senior Software Engineer building LLM applica
 - [Tailwind CSS](https://tailwindcss.com) v4
 - [shadcn/ui](https://ui.shadcn.com) components (button, badge, tabs, tooltip, separator)
 - [Motion](https://motion.dev) for animation
-- Deployed on Netlify (`netlify.toml`)
+- Deployed on GitHub Pages by `.github/workflows/deploy.yml` on every push to `master`
 
 ## Run it locally
 
