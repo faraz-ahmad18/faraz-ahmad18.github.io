@@ -10,7 +10,7 @@ import {
 import { FaJava, FaAws, FaLinkedinIn } from "react-icons/fa6";
 import {
   Boxes, BrainCircuit, Database, DatabaseZap, Gauge, Layers, Mail, MessageSquareText,
-  Network, Server, SlidersHorizontal, Sparkles, Workflow,
+  Network, Server, Sparkles, Workflow, Bot,
 } from "lucide-react";
 
 /* ------------------------------------------------------------------ */
@@ -49,8 +49,8 @@ export const profile = {
 export const stats = [
   { value: 5, suffix: "+", label: "Years experience" },
   { value: 65, suffix: "%", label: "Faster reports with an LLM + RAG assistant" },
-  { value: 18, suffix: "h", label: "Model retraining via MLOps, down from 5 days" },
-  { value: 50, suffix: "M+", label: "Daily events behind the RAG analytics" },
+  { value: 95, suffix: "%+", label: "Answer accuracy behind CI-gated LLM evals, up from 75%" },
+  { value: 150, suffix: "", label: "Weekly users of the agentic RAG assistant I designed" },
 ];
 
 export type Social = { label: string; href: string; icon: IconType };
@@ -68,12 +68,13 @@ export const socials: Social[] = [
 export const about = {
   paragraphs: [
     "I'm a **Senior Software Engineer** at Samsung with 5+ years of experience building production **LLM applications, ML infrastructure, and distributed backend systems**. I work across the stack, from RAG pipelines and model training to Next.js front ends and Spring Boot services on Kubernetes.",
-    "At Samsung I built an **LLM-powered analytics assistant** using LangChain and RAG over a campaign data platform ingesting 50M+ events a day, cutting analyst report time by 65%. I also built an end-to-end **MLOps pipeline on GCP Vertex AI** that took model retraining from five days to 18 hours, a **Featurebase DB** caching layer with 40% faster queries, and migrated **Apache Airflow** from AWS to GCP for a 25% cost reduction.",
+    "At Samsung I own the design of **Ask Campaign**, an agentic LLM assistant on Gemini that answers questions over 50M+ campaign events a day using SQL, metric and chart tools. It has 150 weekly users and cut report time by 65%. Its **hybrid RAG** retrieval (pgvector, full-text search and a reranker) sits behind an **evaluation gate in CI** that took answer accuracy from 75% to over 95%.",
+    "I also built an end-to-end **MLOps pipeline on GCP Vertex AI** that took model retraining from five days to 18 hours, led the **Airflow migration** from AWS to GCP for a 25% cost reduction, and mentor junior engineers through code reviews and their first design docs.",
     "Beyond work, I'm a competitive programmer with a **4-star CodeChef rating** (max 1936) and Institute Rank 1, and I hold a **Deep Learning** certification from NPTEL, IIT Madras.",
   ],
   highlights: [
-    "LLM apps & RAG",
-    "MLOps & distributed training",
+    "LLM apps, agents & RAG",
+    "LLM evaluation & MLOps",
     "Full stack (Next.js + Spring Boot)",
     "Cloud native (AWS & GCP)",
     "Distributed systems",
@@ -100,14 +101,17 @@ export const experience: Job[] = [
     period: "Jan 2024 – Present",
     location: "Bengaluru, KA",
     current: true,
-    tech: ["LangChain", "RAG", "PyTorch", "Vertex AI", "Next.js", "React", "Spring Boot", "Python", "GKE", "Docker", "PostgreSQL", "Grafana", "Apache Airflow", "BigQuery"],
+    tech: ["Gemini", "Vertex AI", "RAG", "pgvector", "LangChain", "PyTorch", "Next.js", "React", "Spring Boot", "Python", "GKE", "Docker", "PostgreSQL", "Grafana", "Apache Airflow", "BigQuery"],
     wins: [
-      { metric: "65% faster reports", text: "Developed an **LLM-powered analytics assistant** using LangChain and RAG over a campaign data platform ingesting **50M+ events daily**." },
-      { metric: "5 days → 18 hours", text: "Built an end-to-end **MLOps pipeline on GCP Vertex AI** for a PyTorch-based email subject-line optimization model, using distributed training to cut retraining time." },
-      { metric: "40% faster queries", text: "Engineered a high-performance caching layer using in-memory bitmap **Featurebase DB** and Python for large-scale dataset querying." },
+      { metric: "150 weekly users", text: "Owned the design of **Ask Campaign**, an **agentic LLM assistant** on Gemini (Vertex AI) with SQL, metric-search, breakdown and chart tools over **50M+ events a day**, cutting report-generation time by 65%." },
+      { metric: "75% → 95%+ accuracy", text: "Built the **LLM evaluation** pipeline: a 200+ question gold set scored on execution accuracy and recall@5, plus an **LLM judge** calibrated to human labels (90%+ agreement), gating every release in CI." },
+      { metric: "Hybrid RAG", text: "Built retrieval with **text-embedding-004** embeddings in **pgvector** (Cloud SQL), Postgres full-text search and a **reranker**, routing simple questions to a smaller, faster model." },
+      { metric: "5 days → 18 hours", text: "Built an end-to-end **MLOps pipeline on GCP Vertex AI** for a PyTorch email subject-line model, using distributed training to cut retraining time." },
+      { metric: "40% faster queries", text: "Engineered a caching layer on in-memory bitmap **Featurebase DB** and Python for querying the large-scale campaign dataset." },
       { metric: "30% less deploy time", text: "Architected a **full-stack campaign analytics platform** with Next.js and React, shipped through a CI/CD pipeline on Docker and Google Cloud Build." },
-      { metric: "60% faster detection", text: "Architected **Spring Boot microservices on GKE** and introduced **Grafana** monitoring across 12 services, cutting mean time to detection (MTTD)." },
-      { metric: "25% cost reduction", text: "Migrated **Apache Airflow** workloads from AWS to GCP, optimizing Spark jobs to BigQuery for improved workflow performance." },
+      { metric: "60% faster detection", text: "Designed **Spring Boot microservices on GKE** with **Grafana** monitoring across 12 services, plus an **on-call agent** that queries Grafana and logs." },
+      { metric: "25% cost reduction", text: "Wrote the design doc for and led the **Apache Airflow** migration from AWS to GCP, moving Spark jobs to BigQuery." },
+      { metric: "2 engineers mentored", text: "**Mentored two junior engineers** through code reviews, pairing and their first design docs." },
     ],
   },
   {
@@ -142,7 +146,7 @@ export const skillGroups: SkillGroup[] = [
       { name: "LangChain", icon: SiLangchain, color: "currentColor" },
       { name: "Prompt Eng.", icon: lu(MessageSquareText), color: "var(--brand)" },
       { name: "LLM Evaluation", icon: lu(Gauge), color: "var(--brand)" },
-      { name: "Fine-tuning", icon: lu(SlidersHorizontal), color: "var(--brand)" },
+      { name: "AI Agents", icon: lu(Bot), color: "var(--brand)" },
       { name: "PyTorch", icon: SiPytorch, color: "#ee4c2c" },
       { name: "TensorFlow", icon: SiTensorflow, color: "#ff6f00" },
       { name: "Keras", icon: SiKeras, color: "#d00000" },
