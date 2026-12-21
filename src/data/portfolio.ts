@@ -329,7 +329,7 @@ export const achievements: Achievement[] = [
 ];
 
 export const education = {
-  degree: "Bachelor of Technology in Software Engineering",
+  degree: "Bachelor of Technology in Computer Science and Engineering",
   school: "Galgotias University, Greater Noida",
   period: "Aug 2018 – May 2022",
   gpa: "8.8 / 10",
