@@ -26,7 +26,7 @@ export const profile = {
   role: "Senior Software Engineer",
   company: "Samsung",
   location: "Bengaluru, Karnataka",
-  education: "B.Tech Software Eng · CGPA 8.8",
+  education: "B.Tech Computer Science & Eng · CGPA 8.8",
   email: "fa6879@gmail.com",
   resumeUrl:
     "https://drive.google.com/file/d/1e7dkncTDkLUcPvjxOaCmSDJ6TBSN3qkH/view?usp=sharing",
